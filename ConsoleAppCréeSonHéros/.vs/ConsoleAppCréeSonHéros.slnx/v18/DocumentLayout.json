@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nharle\\Documents\\Depots-Git\\Programmation-Dotnet-Sio1\\ConsoleAppCr\u00E9eSonH\u00E9ros\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{55345768-7A64-95A4-E373-31791EAB9D1D}|ConsoleAppCr\u00E9eSonH\u00E9ros\\ConsoleAppCr\u00E9eSonH\u00E9ros.csproj|c:\\users\\nharle\\documents\\depots-git\\programmation-dotnet-sio1\\consoleappcr\u00E9esonh\u00E9ros\\consoleappcr\u00E9esonh\u00E9ros\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55345768-7A64-95A4-E373-31791EAB9D1D}|ConsoleAppCr\u00E9eSonH\u00E9ros\\ConsoleAppCr\u00E9eSonH\u00E9ros.csproj|solutionrelative:consoleappcr\u00E9esonh\u00E9ros\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nharle\\Documents\\Depots-Git\\Programmation-Dotnet-Sio1\\ConsoleAppCr\u00E9eSonH\u00E9ros\\ConsoleAppCr\u00E9eSonH\u00E9ros\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleAppCr\u00E9eSonH\u00E9ros\\Program.cs",
+              "ToolTip": "C:\\Users\\nharle\\Documents\\Depots-Git\\Programmation-Dotnet-Sio1\\ConsoleAppCr\u00E9eSonH\u00E9ros\\ConsoleAppCr\u00E9eSonH\u00E9ros\\Program.cs",
+              "RelativeToolTip": "ConsoleAppCr\u00E9eSonH\u00E9ros\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T14:33:02.874Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

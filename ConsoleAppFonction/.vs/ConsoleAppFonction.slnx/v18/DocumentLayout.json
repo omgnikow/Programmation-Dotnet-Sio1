@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nharle\\Documents\\Depots-Git\\Programmation-Dotnet-Sio1\\ConsoleAppFonction\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09DFD7A7-AF30-4911-A63A-60EFFA1B0C07}|ConsoleAppFonction\\ConsoleAppFonction.csproj|c:\\users\\nharle\\documents\\depots-git\\programmation-dotnet-sio1\\consoleappfonction\\consoleappfonction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09DFD7A7-AF30-4911-A63A-60EFFA1B0C07}|ConsoleAppFonction\\ConsoleAppFonction.csproj|solutionrelative:consoleappfonction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nharle\\Documents\\Depots-Git\\Programmation-Dotnet-Sio1\\ConsoleAppFonction\\ConsoleAppFonction\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleAppFonction\\Program.cs",
+              "ToolTip": "C:\\Users\\nharle\\Documents\\Depots-Git\\Programmation-Dotnet-Sio1\\ConsoleAppFonction\\ConsoleAppFonction\\Program.cs",
+              "RelativeToolTip": "ConsoleAppFonction\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T13:43:06.258Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
