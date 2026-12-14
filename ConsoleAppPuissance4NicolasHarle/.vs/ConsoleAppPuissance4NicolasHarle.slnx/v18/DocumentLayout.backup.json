@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nharle\\Documents\\Depots-Git\\Programmation-Dotnet-Sio1\\ConsoleAppPuissance4NicolasHarle\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F560EA95-2E98-4CAD-96B0-F972A925F434}|ConsoleAppPuissance4NicolasHarle\\ConsoleAppPuissance4NicolasHarle.csproj|c:\\users\\nharle\\documents\\depots-git\\programmation-dotnet-sio1\\consoleapppuissance4nicolasharle\\consoleapppuissance4nicolasharle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F560EA95-2E98-4CAD-96B0-F972A925F434}|ConsoleAppPuissance4NicolasHarle\\ConsoleAppPuissance4NicolasHarle.csproj|solutionrelative:consoleapppuissance4nicolasharle\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nharle\\Documents\\Depots-Git\\Programmation-Dotnet-Sio1\\ConsoleAppPuissance4NicolasHarle\\ConsoleAppPuissance4NicolasHarle\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleAppPuissance4NicolasHarle\\Program.cs",
+              "ToolTip": "C:\\Users\\nharle\\Documents\\Depots-Git\\Programmation-Dotnet-Sio1\\ConsoleAppPuissance4NicolasHarle\\ConsoleAppPuissance4NicolasHarle\\Program.cs*",
+              "RelativeToolTip": "ConsoleAppPuissance4NicolasHarle\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T12:41:23.781Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
